@@ -1,24 +1,37 @@
 {
   "name": "blackboxapp.blackboxagent",
   "version": "3.4.36",
-  "description": "Blackbox Agent application",
+  "description": "Free and open-source Blackbox Agent application - 100% free to use",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs": "echo \"Blackbox Agent 3.4.36 - Free and open-source AI agent\""
   },
   "keywords": [
     "blackbox",
     "agent",
-    "ai"
+    "ai",
+    "free",
+    "open-source",
+    "mit-license"
   ],
   "author": "sebbeboia",
   "license": "MIT",
+  "homepage": "https://github.com/sebbeboia/blackboxapp.blackboxagent-3.4.36#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebbeboia/blackboxapp.blackboxagent-3.4.36.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sebbeboia/blackboxapp.blackboxagent-3.4.36/issues"
+  },
   "dependencies": {
     "express": "^4.18.2"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
-  }
+  },
+  "funding": false
 }
